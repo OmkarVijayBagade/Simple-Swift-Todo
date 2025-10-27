@@ -19,7 +19,9 @@ This app helps you manage your daily tasks with a clean design, smooth animation
 
 | Todo Screen | About Screen |
 |--------------|--------------|
-| *(Add your screenshot here)* | *(Add your screenshot here)* |
+| <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2025-10-27 at 18 35 36" src="https://github.com/user-attachments/assets/9c414c26-bb8a-4cbd-94e8-343e5643bedb" /> | <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2025-10-27 at 18 36 13" src="https://github.com/user-attachments/assets/ce7e695c-2a94-4624-858c-e2fb6cdd1281" />
+ |
+
 
 ---
 
